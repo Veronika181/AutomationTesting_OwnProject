@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Výstupy testů
+reports/
+report.html
+assets/
+.pytest_cache/
+*.log
