@@ -49,4 +49,4 @@ pytest --html=reports/report.html        # HTML report
 
 ## Author
 
-Veronika Ondrušová · [LinkedIn](https://www.linkedin.com/in/veronika-obrtelov%C3%A1/)
+Veronika Ondrušová · [LinkedIn](https://www.linkedin.com/in/veronika-ondrusova/)
