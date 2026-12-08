@@ -1,5 +1,7 @@
 # Selenium + pytest tests for eDálnice
 
+[![Tests](https://github.com/Veronika181/AutomationTesting_OwnProject/actions/workflows/tests.yml/badge.svg)](https://github.com/Veronika181/AutomationTesting_OwnProject/actions/workflows/tests.yml)
+
 Automated UI tests for [edalnice.gov.cz](https://edalnice.gov.cz), the official Czech e-shop for electronic motorway vignettes. Written in Python with Selenium WebDriver and pytest, using the Page Object Model.
 
 ## What is tested
@@ -46,6 +48,10 @@ pytest --headed                          # show the browser window
 pytest --browser-name firefox            # run in Firefox
 pytest --html=reports/report.html        # HTML report
 ```
+
+## Continuous integration
+
+GitHub Actions runs the suite in headless Chrome and Firefox on every push and pull request, and every Monday to catch changes on the live site. The HTML report of each run is attached as an artifact.
 
 ## Author
 

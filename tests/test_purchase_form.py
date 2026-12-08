@@ -18,7 +18,9 @@ def test_wizard_has_five_steps(purchase):
 
 def test_empty_plates_show_format_error(purchase):
     purchase.click_next()
-    assert purchase.form_messages() == [FORMAT_ERROR, FORMAT_ERROR]
+    messages = purchase.form_messages()
+    # Formulář může ukázat i další hlášky (např. k výběru státu), proto počítáme jen tu naši.
+    assert messages.count(FORMAT_ERROR) == 2, messages
 
 
 def test_different_plates_show_mismatch_error(purchase):
