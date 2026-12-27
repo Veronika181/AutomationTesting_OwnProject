@@ -1,6 +1,6 @@
 # Selenium + pytest tests for eDálnice
 
-[![Tests](https://github.com/Veronika181/AutomationTesting_OwnProject/actions/workflows/tests.yml/badge.svg)](https://github.com/Veronika181/AutomationTesting_OwnProject/actions/workflows/tests.yml)
+[![Tests](https://github.com/Veronika181/selenium-python-edalnice/actions/workflows/tests.yml/badge.svg)](https://github.com/Veronika181/selenium-python-edalnice/actions/workflows/tests.yml)
 
 Automated UI tests for [edalnice.gov.cz](https://edalnice.gov.cz), the official Czech e-shop for electronic motorway vignettes. Written in Python with Selenium WebDriver and pytest, using the Page Object Model.
 
